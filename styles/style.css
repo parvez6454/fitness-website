@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+body{
+    background: rgba(0, 0, 0, 1);
+    color: white;
+}
+/* navbar style */
+nav{
+    padding: 5px;
+    display: flex;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: space-between;
+    align-items: center;
+}
+nav>p{
+    font-size: 36px;
+    color: #E6533C;
+    font-weight: bold;
+    font-style: italic;
+}
+nav>div{
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    gap: 47px;
+    align-items: center;
+    border-radius: 39px;
+    padding: 2px 5px;
+}
+.home-btn{
+    background-color: #E6533C;
+    padding: 5px 10px;
+    border-radius: 46px;
+}
+nav>span{
+    margin-right: 5px;
+    display: none;
+}
+/* banner section design */
+.banner-container{
+    border: 2px solid red;
+    min-height: 400px;
+    padding: 10px;
+    display: flex;
+
+}
+.banner-left{
+    border: 2px solid green;
+    height: 200px;
+    width: 50%;
+
+}
+.banner-right{
+border: 2px solid blue;
+height: 200px;
+width: 50%;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+/* responsive codes */
+@media screen and (max-width:576px) {
+  .menu-container{
+   display: none;
+  }  
+  nav>span{
+    margin-right: 5px;
+    display: inline;
+}
+}
